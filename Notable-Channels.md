@@ -9,7 +9,7 @@
   <img src='https://i.imgur.com/UdEHJNr.png' height='290' width='290'/>
 </p>
 
-`mixed4a_3x3_bottleneck_pre_relu_2_channel_83` & `mixed4a_3x3_bottleneck_pre_relu_2_channel_84`
+`mixed4a_3x3_bottleneck_pre_relu_channel_83` & `mixed4a_3x3_bottleneck_pre_relu_channel_84`
 
 # Lizards and Feathers: 
 
@@ -18,7 +18,7 @@
   <img src='https://i.imgur.com/JLjahN6.png' height='290' width='290'/>
 </p>
 
-`mixed4c_pool_reduce_2_channel_07` & `mixed4c_pool_reduce_2_channel_17`
+`mixed4c_pool_reduce_channel_07` & `mixed4c_pool_reduce_channel_17`
 
 # Small Rodents and Glowing Spirals: 
 
@@ -27,7 +27,7 @@
   <img src='https://i.imgur.com/zBj9a8z.png' height='290' width='290'/>
 </p>
 
-`mixed4c_pool_reduce_2_channel_23` & `mixed4c_pool_reduce_2_channel_53`
+`mixed4c_pool_reduce_channel_23` & `mixed4c_pool_reduce_channel_53`
 
 # 3D Shapes and Shinny Things: 
 
@@ -36,7 +36,7 @@
   <img src='https://i.imgur.com/vvc0QcD.png' height='290' width='290'/>
 </p>
 
-`mixed4c_pool_reduce_2_channel_54` & `mixed4c_pool_reduce_2_channel_56`
+`mixed4c_pool_reduce_channel_54` & `mixed4c_pool_reduce_channel_56`
 
 # Houses With Fauna/Plants and Octopus/Squid Tentacles:
 
@@ -45,7 +45,7 @@
   <img src='https://i.imgur.com/c5qlw0M.png' height='290' width='290'/>
 </p>
 
-`mixed4c_pool_reduce_2_channel_61` & `mixed5a_1x1_2_channel_27`
+`mixed4c_pool_reduce_channel_61` & `mixed5a_1x1_channel_27`
 
 # Fish And Sports Related Balls (Tennis Balls, Soccer Balls, Basket Balls,etc...): 
 
@@ -54,7 +54,7 @@
   <img src='https://i.imgur.com/Xe29wkR.png' height='290' width='290'/>
 </p>
 
-`mixed5a_1x1_channel_158` & `mixed5a_1x1_2_channel_09`
+`mixed5a_1x1_channel_158` & `mixed5a_1x1_channel_09`
 
 # Birds On Tree Bark And Clocks: 
  
@@ -63,6 +63,6 @@
   <img src='https://i.imgur.com/KcogfPO.png' height='290' width='290'/>
 </p>
 
-`mixed5a_1x1_2_channel_107` & `mixed5a_1x1_2_channel_134`
+`mixed5a_1x1_channel_107` & `mixed5a_1x1_channel_134`
 
 ---

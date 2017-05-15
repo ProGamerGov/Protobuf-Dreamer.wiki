@@ -21,8 +21,8 @@
 </p>
 
 <p align='center'>
-  <img src='https://i.imgur.com/Uy5w608.png' height='290' width='290'/>
-  <img src='https://i.imgur.com/vvc0QcD.png' height='290' width='290'/>
+  <img src='https://i.imgur.com/l7wGFDs.png' height='290' width='290'/>
+  <img src='https://i.imgur.com/c5qlw0M.png' height='290' width='290'/>
 </p>
 
 ---

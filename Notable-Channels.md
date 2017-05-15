@@ -12,10 +12,14 @@
   <img src='https://i.imgur.com/JLjahN6.png' height='290' width='290'/>
 </p>
 
+`mixed4c_pool_reduce_2_channel_07` & `mixed4c_pool_reduce_2_channel_17`
+
 <p align='center'>
   <img src='https://i.imgur.com/tshU0K4.png' height='290' width='290'/>
   <img src='https://i.imgur.com/zBj9a8z.png' height='290' width='290'/>
 </p>
+
+`mixed4c_pool_reduce_2_channel_23` & `mixed4c_pool_reduce_2_channel_53`
 
 <p align='center'>
   <img src='https://i.imgur.com/Uy5w608.png' height='290' width='290'/>

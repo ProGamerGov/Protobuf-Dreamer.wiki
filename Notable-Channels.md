@@ -29,7 +29,7 @@
 
 `mixed4c_pool_reduce_channel_23` & `mixed4c_pool_reduce_channel_53`
 
-# 3D Shapes and Shinny Things: 
+# 3D Shapes and Shiny Things: 
 
 <p align='center'>
   <img src='https://i.imgur.com/Uy5w608.png' height='290' width='290'/>

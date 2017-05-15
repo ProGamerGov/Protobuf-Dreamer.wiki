@@ -74,4 +74,11 @@
 
 `mixed5a_1x1_channel_198` & `mixed4c_channel_56`
 
+# Letters/Numbers: 
+
+<p align='center'>
+  <img src='https://i.imgur.com/oSO6I1k.png' height='290' width='290'/>
+</p>
+
+`mixed4c_channel_87`
 ---

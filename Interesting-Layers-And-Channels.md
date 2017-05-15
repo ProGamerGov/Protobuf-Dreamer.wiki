@@ -38,14 +38,13 @@
 
 `mixed4c_pool_reduce_channel_54` & `mixed4c_pool_reduce_channel_56`
 
-# Houses With Fauna/Plants and Octopus/Squid Tentacles:
+# Houses With Fauna/Plants:
 
 <p align='center'>
   <img src='https://i.imgur.com/l7wGFDs.png' height='290' width='290'/>
-  <img src='https://i.imgur.com/c5qlw0M.png' height='290' width='290'/>
 </p>
 
-`mixed4c_pool_reduce_channel_61` & `mixed5a_1x1_channel_27`
+`mixed4c_pool_reduce_channel_61`
 
 # Fish And Sports Related Balls (Tennis Balls, Soccer Balls, Basket Balls,etc...): 
 

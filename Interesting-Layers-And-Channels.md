@@ -42,9 +42,10 @@
 
 <p align='center'>
   <img src='https://i.imgur.com/l7wGFDs.png' height='290' width='290'/>
+  <img src='https://i.imgur.com/E0llxPR.png' height='290' width='290'/>
 </p>
 
-`mixed4c_pool_reduce_channel_61`
+`mixed4c_pool_reduce_channel_61` & `mixed4a_3x3_bottleneck_pre_relu_channel_51`
 
 # Fish And Sports Related Balls (Tennis Balls, Soccer Balls, Basket Balls,etc...): 
 

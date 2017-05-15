@@ -47,12 +47,22 @@
 
 `mixed4c_pool_reduce_2_channel_61` & `mixed5a_1x1_2_channel_27`
 
-# Fish: 
+# Fish And Sports Related Balls (Tennis Balls, Soccer Balls, Basket Balls,etc...): 
 
 <p align='center'>
   <img src='https://i.imgur.com/2Kn1N6R.png' height='290' width='290'/>
+  <img src='https://i.imgur.com/Xe29wkR.png' height='290' width='290'/>
 </p>
 
-`mixed5a_1x1_channel_158`
+`mixed5a_1x1_channel_158` & `mixed5a_1x1_2_channel_09`
+
+# Birds On Tree Bark And Clocks: 
+ 
+<p align='center'>
+  <img src='https://i.imgur.com/OnSJwkp.png' height='290' width='290'/>
+  <img src='https://i.imgur.com/KcogfPO.png' height='290' width='290'/>
+</p>
+
+`mixed5a_1x1_2_channel_107` & `mixed5a_1x1_2_channel_134`
 
 ---

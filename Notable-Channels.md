@@ -1,6 +1,8 @@
 ---
 
+<p align='center'>
 ## Green Plants and weird Fractal patterns:
+</p>
 
 <p align='center'>
   <img src='https://i.imgur.com/gDJ7lgB.png' height='290' width='290'/>

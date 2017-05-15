@@ -26,9 +26,13 @@
   <img src='https://i.imgur.com/vvc0QcD.png' height='290' width='290'/>
 </p>
 
+`mixed4c_pool_reduce_2_channel_54` & `mixed4c_pool_reduce_2_channel_56`
+
 <p align='center'>
   <img src='https://i.imgur.com/l7wGFDs.png' height='290' width='290'/>
   <img src='https://i.imgur.com/c5qlw0M.png' height='290' width='290'/>
 </p>
+
+`mixed4c_pool_reduce_2_channel_61` & `mixed5a_1x1_2_channel_27`
 
 ---

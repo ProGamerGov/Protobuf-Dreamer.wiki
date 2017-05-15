@@ -38,7 +38,7 @@
 
 `mixed4c_pool_reduce_channel_54` & `mixed4c_pool_reduce_channel_56`
 
-# Houses With Fauna/Plants:
+# Houses With Fauna/Plants and Squares:
 
 <p align='center'>
   <img src='https://i.imgur.com/l7wGFDs.png' height='290' width='290'/>

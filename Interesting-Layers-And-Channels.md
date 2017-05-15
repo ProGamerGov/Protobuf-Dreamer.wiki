@@ -11,7 +11,7 @@
 
 `mixed4a_3x3_bottleneck_pre_relu_channel_83` & `mixed4a_3x3_bottleneck_pre_relu_channel_84`
 
-# Lizards and Feathers: 
+# Lizards/Snakes and Feathers: 
 
 <p align='center'>
   <img src='https://i.imgur.com/fwpiVNJ.png' height='290' width='290'/>

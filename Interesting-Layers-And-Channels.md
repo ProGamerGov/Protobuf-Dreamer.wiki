@@ -65,13 +65,13 @@
 
 `mixed5a_1x1_channel_107` & `mixed5a_1x1_channel_134`
 
-# Plants On A Metal Ground And : 
+# Plants On A Metal Ground And Quadrilaterals: 
  
 <p align='center'>
   <img src='https://i.imgur.com/JJgJefz.png' height='290' width='290'/>
-
+  <img src='https://i.imgur.com/gSbNnDA.png' height='290' width='290'/>
 </p>
 
-`mixed5a_1x1_channel_198` 
+`mixed5a_1x1_channel_198` & `mixed4c_channel_56`
 
 ---

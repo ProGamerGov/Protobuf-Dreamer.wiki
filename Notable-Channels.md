@@ -1,11 +1,15 @@
 ---
 
+Green Plants and weird Fractal patterns:
+
 <p align='center'>
   <img src='https://i.imgur.com/gDJ7lgB.png' height='290' width='290'/>
   <img src='https://i.imgur.com/UdEHJNr.png' height='290' width='290'/>
 </p>
 
 `mixed4a_3x3_bottleneck_pre_relu_2_channel_83` & `mixed4a_3x3_bottleneck_pre_relu_2_channel_84`
+
+Lizards and Feathers: 
 
 <p align='center'>
   <img src='https://i.imgur.com/fwpiVNJ.png' height='290' width='290'/>
@@ -14,12 +18,16 @@
 
 `mixed4c_pool_reduce_2_channel_07` & `mixed4c_pool_reduce_2_channel_17`
 
+Small Rodents and Glowing Spirals: 
+
 <p align='center'>
   <img src='https://i.imgur.com/tshU0K4.png' height='290' width='290'/>
   <img src='https://i.imgur.com/zBj9a8z.png' height='290' width='290'/>
 </p>
 
 `mixed4c_pool_reduce_2_channel_23` & `mixed4c_pool_reduce_2_channel_53`
+
+3D Shapes and Shinny Things: 
 
 <p align='center'>
   <img src='https://i.imgur.com/Uy5w608.png' height='290' width='290'/>
@@ -28,12 +36,15 @@
 
 `mixed4c_pool_reduce_2_channel_54` & `mixed4c_pool_reduce_2_channel_56`
 
+Houses With Fauna/Plants and Octopus/Squid Tentacles:
 <p align='center'>
   <img src='https://i.imgur.com/l7wGFDs.png' height='290' width='290'/>
   <img src='https://i.imgur.com/c5qlw0M.png' height='290' width='290'/>
 </p>
 
 `mixed4c_pool_reduce_2_channel_61` & `mixed5a_1x1_2_channel_27`
+
+Fish: 
 
 <p align='center'>
   <img src='https://i.imgur.com/2Kn1N6R.png' height='290' width='290'/>

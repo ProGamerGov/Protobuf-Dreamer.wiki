@@ -1,12 +1,12 @@
 ---
 
 
-# Green Plants and weird Fractal patterns:
+# Green Plants and Weird Fractal patterns:
 
 
 <p align='center'>
-  <img src='https://i.imgur.com/gDJ7lgB.png' height='290' width='290'/>
   <img src='https://i.imgur.com/UdEHJNr.png' height='290' width='290'/>
+  <img src='https://i.imgur.com/gDJ7lgB.png' height='290' width='290'/>
 </p>
 
 `mixed4a_3x3_bottleneck_pre_relu_channel_83` & `mixed4a_3x3_bottleneck_pre_relu_channel_84`

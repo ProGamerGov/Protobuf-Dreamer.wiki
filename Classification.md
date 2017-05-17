@@ -52,7 +52,4 @@ coil, spiral, volute, whorl, helix (score = 0.02438)
 brain coral (score = 0.02346)
 ```
 
-
----
-
 ---

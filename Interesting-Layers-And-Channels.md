@@ -83,4 +83,13 @@
 
 `mixed4c_channel_87` & `mixed4e_channel_62`
 
+# Arches Hairy Dogs: 
+
+<p align='center'>
+  <img src='https://i.imgur.com/yikTVdb.png' height='290' width='290'/>
+  <img src='https://i.imgur.com/qIOQZse.png' height='290' width='290'/>
+</p>
+
+`mixed4c_channel_477` & `mixed4c_channel_111`
+
 ---

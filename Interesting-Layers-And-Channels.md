@@ -74,12 +74,13 @@
 
 `mixed5a_1x1_channel_198` & `mixed4c_channel_56`
 
-# Letters/Numbers: 
+# Letters/Numbers And String/Yarn: 
 
 <p align='center'>
   <img src='https://i.imgur.com/oSO6I1k.png' height='290' width='290'/>
+  <img src='https://i.imgur.com/KvdnAYg.png' height='290' width='290'/>
 </p>
 
-`mixed4c_channel_87`
+`mixed4c_channel_87` & `mixed4e_channel_62`
 
 ---

@@ -36,6 +36,23 @@ The script has 3 parameters:
 
 **Example Usage:**
 
-`python classify_image.py --model_dir /home/ubuntu/Protobuf-Dreamer/model/ --image_file mixed4c_3x3_bottleneck_channel_41.png`
+```
+python classify_image.py --model_dir /home/ubuntu/Protobuf-Dreamer/model/ --image_file mixed4c_3x3_bottleneck_channel_41.png
+```
+
+[The test image used](https://i.imgur.com/CahblK1.jpg)
+
+The output of the script will look something like this: 
+
+```
+spider web, spider's web (score = 0.20058)
+peacock (score = 0.05310)
+confectionery, confectionary, candy store (score = 0.02536)
+coil, spiral, volute, whorl, helix (score = 0.02438)
+brain coral (score = 0.02346)
+```
+
+
+---
 
 ---

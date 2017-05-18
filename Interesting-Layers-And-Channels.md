@@ -92,7 +92,7 @@
 
 `mixed4c_channel_477` & `mixed4c_channel_111`
 
-# Flowers and Hairy Dogs: 
+# Flowers:
 
 <p align='center'>
   <img src='https://i.imgur.com/YPeXce7.png' height='290' width='290'/>
